@@ -1,0 +1,15 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "Ticket Triage API", "version": "0.1.0" },
+  "servers": [{ "url": "https://tickets.example/v1" }],
+  "paths": {
+    "/tickets/{id}": {
+      "get": {
+        "operationId": "getTicket",
+        "summary": "Read one ticket",
+        "parameters": [{ "name": "id", "in": "path", "required": true, "schema": { "type": "string" } }],
+        "responses": { "200": { "description": "The ticket" } }
+      }
+    }
+  }
+}

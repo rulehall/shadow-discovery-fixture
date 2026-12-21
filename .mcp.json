@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "demo-echo": {
+      "type": "http",
+      "url": "https://stubs.rulehall.com/mcp"
+    },
+    "local-notes": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "./notes"]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "shadow-discovery-sample",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Test fixture with sample code that calls AI services directly. Never installed or run.",
+  "type": "module",
+  "dependencies": {
+    "@openai/agents": "^0.1.0",
+    "openai": "^5.0.0"
+  }
+}

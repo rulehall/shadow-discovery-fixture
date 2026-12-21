@@ -1,0 +1,18 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Invoice Helper",
+  "description": "Sample A2A agent card for a test fixture. The host is a reserved example domain.",
+  "url": "https://agents.example/a2a/invoice-helper",
+  "version": "0.1.0",
+  "capabilities": { "streaming": false },
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "skills": [
+    {
+      "id": "summarize-invoice",
+      "name": "Summarize invoice",
+      "description": "Summarizes an invoice in one paragraph.",
+      "tags": ["invoices"]
+    }
+  ]
+}
